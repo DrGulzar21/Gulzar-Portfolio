@@ -1,0 +1,45 @@
+.experience{
+
+    padding:70px;
+
+    background:#F4F6F9;
+
+}
+
+.experience h2{
+
+    text-align:center;
+
+    color:#0D47A1;
+
+    margin-bottom:40px;
+
+}
+
+.card{
+
+    background:white;
+
+    margin:20px auto;
+
+    padding:20px;
+
+    width:80%;
+
+    border-left:6px solid #0D47A1;
+
+    box-shadow:0 0 10px rgba(0,0,0,.1);
+
+}
+
+.card h3{
+
+    color:#0D47A1;
+
+}
+
+.card h4{
+
+    margin:10px 0;
+
+}

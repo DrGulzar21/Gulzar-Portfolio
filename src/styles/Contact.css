@@ -1,0 +1,55 @@
+.contact{
+
+padding:70px;
+
+background:#F4F6F9;
+
+}
+
+.contact h2{
+
+text-align:center;
+
+margin-bottom:40px;
+
+color:#0D47A1;
+
+}
+
+.contact-card{
+
+width:70%;
+
+margin:auto;
+
+background:white;
+
+padding:40px;
+
+border-radius:10px;
+
+box-shadow:0 0 10px rgba(0,0,0,.1);
+
+}
+
+.contact-card p{
+
+margin-bottom:20px;
+
+font-size:18px;
+
+}
+
+.contact-card a{
+
+color:#1565C0;
+
+text-decoration:none;
+
+}
+
+.contact-card a:hover{
+
+text-decoration:underline;
+
+}
